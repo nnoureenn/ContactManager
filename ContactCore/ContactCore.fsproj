@@ -7,6 +7,7 @@
 
   <ItemGroup>
     <Compile Include="Contacts.fs" />
+    <Compile Include="Search.fs" />
     <Compile Include="Program.fs" />
   </ItemGroup>
 
