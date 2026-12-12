@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Logic and search are shared with ContactCore, not copied. -->
+    <Compile Include="..\ContactCore\Contacts.fs" Link="Contacts.fs" />
+    <Compile Include="..\ContactCore\Search.fs" Link="Search.fs" />
+    <Compile Include="Validation.fs" />
+    <Compile Include="UI.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>
