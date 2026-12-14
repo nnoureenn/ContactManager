@@ -1,4 +1,5 @@
 ﻿open Contacts
+open Validation
 
 let (r1, book1) = addContact "Ahmed" "01001234567" "ahmed@mail.com" emptyBook
 let (r2, book2) = addContact "Sara" "01112223333" "sara@mail.com" book1
@@ -26,3 +27,7 @@ printfn "%A" r7
 printfn "%A" r8
 printfn "%A" r9
 printfn "%A" (Map.find 1 book9)
+printfn "--- Pair B: validation tests ---"
+printfn "%A" (validateNotEmpty "Name" "Ahmed")
+printfn "%A" (validateNotEmpty "Name" "")
+printfn "%A" (validateNotEmpty "Phone" "   ")
