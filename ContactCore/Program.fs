@@ -31,3 +31,11 @@ printfn "--- Pair B: validation tests ---"
 printfn "%A" (validateNotEmpty "Name" "Ahmed")
 printfn "%A" (validateNotEmpty "Name" "")
 printfn "%A" (validateNotEmpty "Phone" "   ")
+printfn "--- Pair B: full validation tests ---"
+printfn "%A" (validatePhone "01001234567")
+printfn "%A" (validatePhone "0100abc")
+printfn "%A" (validateEmail "ahmed@mail.com")
+printfn "%A" (validateEmail "ahmed@mail")
+printfn "%A" (validateEmail "@mail.com")
+printfn "%A" (validate "Ahmed" "01001234567" "a@b.com")
+printfn "%A" (validate "" "12ab" "bad")
