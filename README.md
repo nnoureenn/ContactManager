@@ -31,9 +31,9 @@ To run the console tests for the logic, search and validation:
 ## Who did what
 | Part | Files | Members |
 |---|---|---|
-| Pair A: core logic | `Contacts.fs` | Noureen , Kenzy |
-| Pair B: search + validation | `Search.fs`, `Validation.fs` | Abdellrahman (validation), Osama |
-| Pair C: GUI | `ContactUI/` | Youssef A , Youssef M |
+| Pair A: core logic | `Contacts.fs` | Noureen , Kenzy, Youssef M |
+| Pair B: search + validation | `Search.fs`, `Validation.fs` | Abdellrahman (validation), Osama, Youssef A |
+
 
 ## Known limitations
 - Contacts are not saved when the app is closed
